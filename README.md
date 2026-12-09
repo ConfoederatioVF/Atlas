@@ -276,17 +276,17 @@ Note that start dates and end dates of subadministrative divisions are encoded v
 
 ### Data Structure.
 
-- .naissance: 
-  - .state_id: number - The corresponding de facto polity which authored the subadministrative division.
-  - .name: string - The name of the subadministrative division.
-  - .endonym: string - The endonymic name of the subadministrative division.
-  - .adm_level: number - The admin level to which the subadministrative division belongs underneath the parent .state_id.
-  - .source: string - Where the subadministrative boundary and data is sourced from; multiple sources are conjoined with a semicolon where present. The associated source map is given in a \*.sources.json file.
-- \*.sources.json: 
-  - .delimiter: string
-  - .domain: string - The macroregion this is a part of, i.e. atlas_subadmin:<macroregion>.
-  - .sources: Object<string>
-    - <source_id>: string
+- `.naissance`: 
+  - `.state_id`: number - The corresponding de facto polity which authored the subadministrative division.
+  - `.name`: string - The name of the subadministrative division.
+  - `.endonym`: string - The endonymic name of the subadministrative division.
+  - `.adm_level`: number - The admin level to which the subadministrative division belongs underneath the parent .state_id.
+  - `.source`: string - Where the subadministrative boundary and data is sourced from; multiple sources are conjoined with a semicolon where present. The associated source map is given in a \*.sources.json file.
+- `*.sources.json`: 
+  - `.delimiter`: string
+  - `.domain`: string - The macroregion this is a part of, i.e. atlas_subadmin:<macroregion>.
+  - `.sources`: Object<string>
+    - `<source_id>`: string
 
 ### File Structure.
 
@@ -307,9 +307,8 @@ Macroregions are defined as follows:
 13. AUSTRAL: Austronesia, excluding Madagascar, and Papua New Guinea
 14. NICETHI: Sub-Saharan Africa, the Sahel, and Western Indian Ocean (excluding Mauritania and Sudan prior to 1AD)
 
-subadmin/: 
-
-- atlas_adm1.naissance - 1st-level subadministrative divisions.
-- atlas_adm2.naissance - 2nd-level subadministrative divisions.
-- atlas_adm3\_<macroregion>.naissance - 3rd-level subadministrative divisions for a given macroregion.
-- <macroregion>\_subadmin_sources.json - Source mapping for a macroregion in terms of where individual subdivisions were referenced from.
+`subadmin/`: 
+- `atlas_adm1.naissance` - 1st-level subadministrative divisions.
+- `atlas_adm2.naissance` - 2nd-level subadministrative divisions.
+- `atlas_adm3\_<macroregion>.naissance` - 3rd-level subadministrative divisions for a given macroregion.
+- `<macroregion>\_subadmin_sources.json` - Source mapping for a macroregion in terms of where individual subdivisions were referenced from.

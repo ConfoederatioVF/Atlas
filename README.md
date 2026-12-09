@@ -310,5 +310,5 @@ Macroregions are defined as follows:
 `subadmin/`: 
 - `atlas_adm1.naissance` - 1st-level subadministrative divisions.
 - `atlas_adm2.naissance` - 2nd-level subadministrative divisions.
-- `atlas_adm3\_<macroregion>.naissance` - 3rd-level subadministrative divisions for a given macroregion.
-- `<macroregion>\_subadmin_sources.json` - Source mapping for a macroregion in terms of where individual subdivisions were referenced from.
+- `atlas_adm3_<macroregion>.naissance` - 3rd-level subadministrative divisions for a given macroregion.
+- `<macroregion>_subadmin_sources.json` - Source mapping for a macroregion in terms of where individual subdivisions were referenced from.

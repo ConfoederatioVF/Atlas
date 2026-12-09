@@ -30,7 +30,7 @@
 
 Atlas is a geospatial dataset comprised of both *de jure* and *de facto* border changes, from 3500BC-2025AD. *De facto* changes are tracked at daily resolution, and *de jure* changes are tracked at yearly resolution.
 
-*De jure* borders can be confusing prior to the emergence of the international system, and so we define it as a composite of three academic databases: [Seshat](https://seshat-db.com/) (<1815AD), [Correlates of War](https://correlatesofwar.org/) (1815AD-1886AD) and [C-Shapes 2.0](https://icr.ethz.ch/data/cshapes/) (1886AD-Present). For consistency purposes, we provide cumulative IDs for each dataset over their entire domain, such that countries after 1815AD have both COW IDs as well as Seshat IDs, and countries after 1886AD have additional Gleditsch and War IDs. 
+*De jure* borders can be confusing prior to the emergence of the international system, and so we define it as a composite of three academic databases: [Seshat](https://seshat-db.com/) (<1815AD), [Correlates of War](https://correlatesofwar.org/) (1815AD-1886AD) and [C-Shapes 2.0](https://icr.ethz.ch/data/cshapes/) (1886AD-Present). For consistency purposes, we provide cumulative IDs for each dataset over their entire domain, such that countries after 1815AD have both COW IDs as well as Seshat IDs, and countries after 1886AD have additional Gleditsch and Ward IDs. 
 
 See **Atlas (de jure)** for more information.
 

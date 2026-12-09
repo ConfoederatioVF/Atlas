@@ -267,3 +267,49 @@ Consistent socioeconomic areal masks, which are not time-dependent, are containe
 - `.cow_code`: number - Correlates of War code for the given polity (1815AD-2025AD).
 - `.gwcode`: number - CShapes-2.0/Gleditsch and Ward code for the given polity (1886AD-2025AD).
 - `.seshat_id`: string - The Seshat ID for the given polity (3500BC-2025AD).
+
+## Atlas (subadmin)
+
+Subadministrative divisions are given from 3500BC to 2026AD for polities in which they are known to have existed. In many polities, these included feudatories and various titles. Many countries did not feature ADM2-3 subdivisions (or their boundaries were unknown), and so these levels tend to be non-comprehensive, unlike ADM1.  
+  
+Note that start dates and end dates of subadministrative divisions are encoded via the keyframe structure. Separate source maps are used to prevent redundancy in mainline files. There is also no unified atlas_adm3.naissance file due to filesize constraints, and these are split by macroregion instead.
+
+### Data Structure.
+
+- .naissance: 
+  - .state_id: number - The corresponding de facto polity which authored the subadministrative division.
+  - .name: string - The name of the subadministrative division.
+  - .endonym: string - The endonymic name of the subadministrative division.
+  - .adm_level: number - The admin level to which the subadministrative division belongs underneath the parent .state_id.
+  - .source: string - Where the subadministrative boundary and data is sourced from; multiple sources are conjoined with a semicolon where present. The associated source map is given in a \*.sources.json file.
+- \*.sources.json: 
+  - .delimiter: string
+  - .domain: string - The macroregion this is a part of, i.e. atlas_subadmin:<macroregion>.
+  - .sources: Object<string>
+    - <source_id>: string
+
+### File Structure.
+
+Macroregions are defined as follows:
+
+ 1. CENTAUR: Northern America
+ 2. POLARIS: Eastern Europe and Russia (including areas under Russian rule and Right-Bank Ukraine)
+ 3. PRETA: Brazil, Bolivia, Guyanas, Paraguay, and the Amazon Basin
+ 4. JADE: China and Mongolia
+ 5. INDUS: South Asia
+ 6. CASTLE: Korea and Japan
+ 7. MANDALA: Southeast Asia excluding West Papua
+ 8. SARAY: Central Asia/Turkestan, including Afghanistan
+ 9. HANDBOOK: MENA, Cyprus, and Transcaucasia (including Mauritania and Sudan prior to 1AD)
+10. MAGNETIC: Western and Central Europe, including Macaronesia
+11. QUIPU: Andean South America and the Southern Cone
+12. JAGUAR: Mesoamerica and the Caribbean
+13. AUSTRAL: Austronesia, excluding Madagascar, and Papua New Guinea
+14. NICETHI: Sub-Saharan Africa, the Sahel, and Western Indian Ocean (excluding Mauritania and Sudan prior to 1AD)
+
+subadmin/: 
+
+- atlas_adm1.naissance - 1st-level subadministrative divisions.
+- atlas_adm2.naissance - 2nd-level subadministrative divisions.
+- atlas_adm3\_<macroregion>.naissance - 3rd-level subadministrative divisions for a given macroregion.
+- <macroregion>\_subadmin_sources.json - Source mapping for a macroregion in terms of where individual subdivisions were referenced from.

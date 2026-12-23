@@ -50,7 +50,65 @@ The main `.naissance` file for de facto boundaries can be found in `/defacto/atl
 
 'Administration', 'Ally', 'Associate', 'Autonomous Region', 'Bantustan', 'Client', 'Colony', 'Company Rule', 'Concession', 'Condominium', 'Constituent County', 'Crown Dependency', 'De Facto Control', 'Dependency', 'Dependent Territory', 'Directorate', 'Dominion', 'External Territory', 'Fief', 'Foederatus', 'Governorate', 'Influence', 'Lease', 'Mandate', 'Military Base', 'Military Occupation', 'Nominal Colony', 'Nominal Possession', 'Nominal Vassal', 'Overseas Collectivity', 'Overseas Department', 'Overseas Province', 'Overseas Territory', 'Personal Union', 'Possession', 'Princely State', 'Protectorate', 'Puppet State', 'Satellite', 'Self-Governing Colony', 'Semi-Autonomous Region', 'Semi-Independent Circuit', 'Special Administrative Region', 'Special Municipality', 'Territory', 'Trading Post', 'Tributary', 'Unincorporated Territory', 'Vassal', 'Viceroyalty'
 
-`.description`: string
+`.description`: string - The last paragraph contains metadata for the given polity, delimited by semicolon, i.e. as follows:
+
+'Status: Sovereign parliamentary republic; Capital: Paris; Official languages: French; Religion: Secular state; Government: Unitary parliamentary republic; Ruler title: President; Head of state: Vincent Auriol; Legislature: Parliament; Historical era: Cold War; Established: 27 October 1946; Disestablished: 4 October 1958; Preceded by: Provisional Government of the French Republic; Succeeded by: French Republic; Currency: French franc'.
+
+<details>
+<summary>Expand `.description` property values (51)</summary>
+- Status
+- Government
+- Religion
+- Historical era
+- Capital
+- Common languages
+- Established
+- Succeeded by
+- Disestablished
+- Ruler title
+- Ruling dynasty
+- Preceded by
+- Historical region
+- Official languages
+- Currency
+- Head of state
+- Legislature
+- Administrative seat
+- Capital and largest city
+- First ruler
+- Representative title
+- Reorganised
+- Largest city
+- Subsequent ruler
+- Overlord
+- Head of government
+- Capital and largest settlement
+- Commander
+- Executive
+- Ruling party
+- Capital and operational headquarters
+- Capital and seat of government
+- Capital-in-exile
+- Co-princes
+- Controlling state
+- First president
+- Governing authority
+- Historic administrative seats
+- Islamised
+- Largest settlement
+- Leader
+- Main port
+- Name registered as Türkiye
+- Notable president
+- Re-established
+- Regional administrative seats
+- Resurged
+- Seat of Supreme Leader
+- Subjugated
+- Summer capital
+- winter capital
+
+</details>
 
 `.id`: string - Isomorphic to `.state_id`, assigned Naissance ID.
 

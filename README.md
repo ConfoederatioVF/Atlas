@@ -56,6 +56,7 @@ The main `.naissance` file for de facto boundaries can be found in `/defacto/atl
 
 <details>
 <summary>Expand <kbd>.description</kbd> property values (51)</summary>
+ 
 - Status
 - Government
 - Religion

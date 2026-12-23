@@ -328,6 +328,7 @@ Consistent socioeconomic areal masks, which are not time-dependent, are containe
 - `.cow_code`: number - Correlates of War code for the given polity (1815AD-2025AD).
 - `.gwcode`: number - CShapes-2.0/Gleditsch and Ward code for the given polity (1886AD-2025AD).
 - `.seshat_id`: string - The Seshat ID for the given polity (3500BC-2025AD).
+- `.state_id`: string - The ID mapping for Atlas de jure onto Atlas de facto.
 
 ## Atlas (subadmin)
 

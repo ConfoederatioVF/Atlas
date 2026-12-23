@@ -353,20 +353,20 @@ Note that start dates and end dates of subadministrative divisions are encoded v
 
 Macroregions are defined as follows:
 
- 1. CENTAUR: Northern America
- 2. POLARIS: Eastern Europe and Russia (including areas under Russian rule and Right-Bank Ukraine)
- 3. PRETA: Brazil, Bolivia, Guyanas, Paraguay, and the Amazon Basin
- 4. JADE: China and Mongolia
- 5. INDUS: South Asia
- 6. CASTLE: Korea and Japan
- 7. MANDALA: Southeast Asia excluding West Papua
- 8. SARAY: Central Asia/Turkestan, including Afghanistan
- 9. HANDBOOK: MENA, Cyprus, and Transcaucasia (including Mauritania and Sudan prior to 1AD)
-10. MAGNETIC: Western and Central Europe, including Macaronesia
-11. QUIPU: Andean South America and the Southern Cone
-12. JAGUAR: Mesoamerica and the Caribbean
-13. AUSTRAL: Austronesia, excluding Madagascar, and Papua New Guinea
-14. NICETHI: Sub-Saharan Africa, the Sahel, and Western Indian Ocean (excluding Mauritania and Sudan prior to 1AD)
+ 1. [CENTAUR-II](https://github.com/CAD-Preserves/CENTAUR): Northern America
+ 2. [POLARIS-II](https://github.com/CAD-Preserves/POLARIS): Eastern Europe and Russia (including areas under Russian rule and Right-Bank Ukraine)
+ 3. [PRETA](https://github.com/CAD-Preserves/PRETA): Brazil, Bolivia, Guyanas, Paraguay, and the Amazon Basin
+ 4. [JADE](https://github.com/CAD-Preserves/JADE): China and Mongolia
+ 5. [INDUS](https://github.com/CAD-Preserves/INDUS): South Asia
+ 6. [CASTLE](https://github.com/CAD-Preserves/CASTLE): Korea and Japan
+ 7. [MANDALA](https://github.com/CAD-Preserves/MANDALA): Southeast Asia excluding West Papua
+ 8. [SARAY](https://github.com/CAD-Preserves/SARAY): Central Asia/Turkestan, including Afghanistan
+ 9. [HANDBOOK](https://github.com/CAD-Preserves/HANDBOOK): MENA, Cyprus, and Transcaucasia (including Mauritania and Sudan prior to 1AD)
+10. [MAGNETIC](https://github.com/CAD-Preserves/MAGNETIC): Western and Central Europe, including Macaronesia
+11. [QUIPU](https://github.com/CAD-Preserves/QUIPU): Andean South America and the Southern Cone
+12. [JAGUAR](https://github.com/CAD-Preserves/JAGUAR): Mesoamerica and the Caribbean
+13. [AUSTRAL](https://github.com/CAD-Preserves/AUSTRAL): Austronesia, excluding Madagascar, and Papua New Guinea
+14. [NICETHI](https://github.com/CAD-Preserves/NICETHI): Sub-Saharan Africa, the Sahel, and Western Indian Ocean (excluding Mauritania and Sudan prior to 1AD)
 
 `subadmin/`: 
 - `atlas_adm1.naissance` - 1st-level subadministrative divisions.

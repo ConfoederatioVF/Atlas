@@ -14,19 +14,21 @@
 
 ## Abstract.
 
-> [!NOTE]
+> [!IMPORTANT]
 > **Atlas de facto** is currently a naive geospatialisation of all Wikipedia corpus text and maps with limited manual edits. Therefore, it inherits the same errors that Wikipedia does. We are actively working to address these problems.
 
-**Atlas** is part of the **Naissance World Model**, a digital model of human society from 10000BC-2025AD.
-- E-mail: [vf@confoederatio.org](mailto:vf@confoederatio.org)
-- Collation: [Github](https://github.com/ConfoederatioVF/Collation) | [Projects](https://projects.confoederatio.org/c/Collation)
-- Dataview: https://dataview.confoederatio.org/
-- <ins>Download:</ins>
-- - Stadestér (Cities, part of Velkscala) | [Github](https://github.com/ConfoederatioVF/Stadester) | [Projects (1.1)](https://projects.confoederatio.org/c/Stadester)
-- - Velkscala (Demographics) | [Github](https://github.com/ConfoederatioVF/Velkscala) | [Datavault (1.0)](https://datavault.confoederatio.org/s/44Pfgt7ya8wE77b)
-- - Eoscala (Economics) | [Github](https://github.com/ConfoederatioVF/Eoscala) | [Datavault (1.5)](https://datavault.confoederatio.org/s/2Kytdej7ABpw4rr)
-- - **Atlas (Polities)** | [Github](https://github.com/ConfoederatioVF/Atlas) | [Datavault (0.7)](https://datavault.confoederatio.org/s/rPntqXwCxzXg4Bk)
-- View legacy Atlas data (<0.7b): https://confoederatio.org/pages/atlas
+> [!NOTE]
+> **Velkscala** is part of the **Naissance World Model**, a digital model of human society from 10000BC to Now.
+> - E-mail: [vf@confoederatio.org](mailto:vf@confoederatio.org)
+> - Collation: [Github](https://github.com/ConfoederatioVF/Collation) | [Projects](https://projects.confoederatio.org/c/Collation)
+> - Dataview: https://dataview.confoederatio.org/
+> - <ins>Download:</ins>
+>   - Stadestér (Cities, part of Velkscala) | [Github](https://github.com/ConfoederatioVF/Stadester) | [Projects (1.1)](https://projects.confoederatio.org/c/Stadester)
+>   - Velkscala (Demographics) | [Github](https://github.com/ConfoederatioVF/Velkscala) | [Datavault (1.0)](https://datavault.confoederatio.org/s/44Pfgt7ya8wE77b)
+>     - Hollinger (Ecology) | [GitHub](https://github.com/ConfoederatioVF/Hollinger) | [Datavault (1.0)](https://datavault.confoederatio.org/s/L6qFywbosK3Fy5E)
+>   - Eoscala (Economics) | [Github](https://github.com/ConfoederatioVF/Eoscala) | [Datavault (1.5)](https://datavault.confoederatio.org/s/2Kytdej7ABpw4rr)
+>   - **Atlas (Polities)** | [Github](https://github.com/ConfoederatioVF/Atlas) | [Datavault (0.7)](https://datavault.confoederatio.org/s/rPntqXwCxzXg4Bk)
+> - View legacy Atlas data (<0.7b): https://confoederatio.org/pages/atlas
 
 Atlas is a geospatial dataset comprised of both *de jure* and *de facto* border changes, from 3500BC-2025AD. *De facto* changes are tracked at daily resolution, and *de jure* changes are tracked at yearly resolution.
 

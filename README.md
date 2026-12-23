@@ -55,7 +55,7 @@ The main `.naissance` file for de facto boundaries can be found in `/defacto/atl
 'Status: Sovereign parliamentary republic; Capital: Paris; Official languages: French; Religion: Secular state; Government: Unitary parliamentary republic; Ruler title: President; Head of state: Vincent Auriol; Legislature: Parliament; Historical era: Cold War; Established: 27 October 1946; Disestablished: 4 October 1958; Preceded by: Provisional Government of the French Republic; Succeeded by: French Republic; Currency: French franc'.
 
 <details>
-<summary>Expand `.description` property values (51)</summary>
+<summary>Expand <kbd>.description</kbd> property values (51)</summary>
 - Status
 - Government
 - Religion
@@ -115,7 +115,7 @@ The main `.naissance` file for de facto boundaries can be found in `/defacto/atl
 `.label`: string
 
 <details>
-<summary>Expand `.label` values (157)</summary>
+<summary>Expand <kbd>.label</kbd> values (157)</summary>
   
 - akan states
 - albanian principalities

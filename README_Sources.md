@@ -36,7 +36,7 @@ Whilst these are known to contain encoding and historical errors, they allow for
 ### Subadministrative Divisions (ADM0-ADM3)
 
 Historical subadministrative divisions from 3500BC-2026AD. ADM0 data is equivalent to **Borders (de facto)**. ADM2-3 layers may not be globally consistent.
-Labels for indigenous peoples taken from worldhistorymaps.com
+
 <details>
 <summary>Methodology</summary>
 

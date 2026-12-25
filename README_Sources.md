@@ -2,7 +2,7 @@
 De facto territorial frontiers from 3500BC to 2025AD, as best we can. Current cutoff date: 1 January 2025.
 Labels for indigenous peoples taken and modified from https://worldhistorymaps.com.
 
-<details>
+<details open>
 <summary>Data Caveats</summary>
   
 Regions outside of Europe, India, and Africa tend to be overly simplified (i.e. Warlord Era, Native American polities). We intend on improving these weakpoints via manual curation and adding diplomatic relations prior to a full release. Note that vassals, colonies, military occupations, parents, and state structures are already encoded.
@@ -10,7 +10,7 @@ Regions outside of Europe, India, and Africa tend to be overly simplified (i.e. 
 Some of the start/end dates for polities are also incorrect, and we are working on this.
 
 </details>
-<details>
+<details open>
 <summary>Methodology</summary>
   
 Largely taken from [Wikipedia](https://www.wikipedia.org/) as part of a web scrape around 2025. Wikimedia maps were largely traced out with further semantic control layers being added. Semantic layers used inferred control over a borderpool with settlements and convex hull wrapping.
@@ -37,7 +37,7 @@ Whilst these are known to contain encoding and historical errors, they allow for
 
 Historical subadministrative divisions from 3500BC-2026AD. ADM0 data is equivalent to **Borders (de facto)**. ADM2-3 layers may not be globally consistent.
 
-<details>
+<details open>
 <summary>Methodology</summary>
 
 Recursive scrape of all publicly accessible HGIS datasets, with fallbacks from georeferenced SVGs, and custom computer vision models for deprojection and autotracing over historical map plates.

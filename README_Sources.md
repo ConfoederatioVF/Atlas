@@ -253,7 +253,7 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 48. [URA Singapore](https://www.ura.gov.sg/)
 49. [VOC & Mataram Treaties (1755-1757)](https://commons.wikimedia.org/wiki/File:Central_Java_1757_after_Treaty_of_Giyanti_and_Salatiga.svg)
 50. [Wyatt (2003)](https://archive.org/details/thailand00davi)
-51. 
+
 </details>
 <details>
 <summary>8. SARAY (View 38 other sources)</summary>

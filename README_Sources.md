@@ -26,7 +26,7 @@ Labels for indigenous peoples taken from worldhistorymaps.com
 <summary>Methodology</summary>
 
 Atlas 0.7b (de jure) is isomorphic to [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9) (which Seshat uses for its historical borders) prior to 1815AD, but differs in containing border adjustments to align better with historical reality.
-,
+
 From 1815AD-1886AD, we take borders from [Correlates of War](https://correlatesofwar.org/data-sets/cow-country-codes-2/), and use [C-Shapes 2.0](https://doi.org/10.1177/00220027211013563) afterwards. For consistency purposes, their original names have been preserved.
 
 Whilst these are known to contain encoding and historical errors, they allow for the qualitative encoding of academic data on institutions or polity status.

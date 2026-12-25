@@ -4,15 +4,19 @@ Labels for indigenous peoples taken and modified from https://worldhistorymaps.c
 
 <details>
 <summary>Data Caveats</summary>
+  
 Regions outside of Europe, India, and Africa tend to be overly simplified (i.e. Warlord Era, Native American polities). We intend on improving these weakpoints via manual curation and adding diplomatic relations prior to a full release. Note that vassals, colonies, military occupations, parents, and state structures are already encoded.
 
 Some of the start/end dates for polities are also incorrect, and we are working on this.
+
 </details>
 <details>
 <summary>Methodology</summary>
+  
 Largely taken from [Wikipedia](https://www.wikipedia.org/) as part of a web scrape around 2025. Wikimedia maps were largely traced out with further semantic control layers being added. Semantic layers used inferred control over a borderpool with settlements and convex hull wrapping.
 
 Certain layers were then subject to manual touch-up.
+
 </details>
 
 ### De Jure (Academic) Borders
@@ -26,6 +30,7 @@ Atlas 0.7b (de jure) is isomorphic to [Cliopatria](https://doi.org/10.1038/s4159
 From 1815AD-1886AD, we take borders from [Correlates of War](https://correlatesofwar.org/data-sets/cow-country-codes-2/), and use [C-Shapes 2.0](https://doi.org/10.1177/00220027211013563) afterwards. For consistency purposes, their original names have been preserved.
 
 Whilst these are known to contain encoding and historical errors, they allow for the qualitative encoding of academic data on institutions or polity status.
+
 </details>
 
 ### Subadministrative Divisions (ADM0-ADM3)

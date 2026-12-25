@@ -122,6 +122,7 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 </details>
 <details>
 <summary>3. PRETA (View 14 other sources)</summary>
+  
 1. [ABS Suriname](https://statistics-suriname.org/)
 2. [Alden (1963)](https://doi.org/10.1215/00182168-43.2.173)
 3. [Bureau of Statistics Guyana](https://statisticsguyana.gov.gy/)
@@ -136,9 +137,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 12. [Pereira & Gonçalves (geobr)](https://github.com/ipeaGIT/geobr)
 13. [Shadowxfox (Colonial Brazil 1750)](https://commons.wikimedia.org/wiki/File:Brazil_in_1750.svg)
 14. [Stangl, HGIS de las Indias (2019)](https://doi.org/10.7910/DVN/29XTPY)
+    
 </details>
 <details>
 <summary>4. JADE (View 11 other sources)</summary>
+  
 1. [C&SD Hong Kong](https://www.censtatd.gov.hk/)
 2. [China Data Center & Harvard (LEIII Census GIS)](https://chgis.fas.harvard.edu/)
 3. [DSEC Macao](https://www.dsec.gov.mo/)
@@ -150,9 +153,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 9. [NSO Mongolia (1212.mn)](https://www.1212.mn/en)
 10. [State Council of Manchukuo (1940)](https://dl.ndl.go.jp/)
 11. [Tan Qixiang (1982-1987)](https://openlibrary.org/books/OL58269542M)
+    
 </details>
 <details>
 <summary>5. INDUS (View 21 other sources)</summary>
+  
 1. [Bangladesh Bureau of Statistics (BBS)](https://www.bbs.gov.bd/)
 2. [Baranī & Ibn Baṭṭūṭa (Delhi Sultanate c. 1340)](https://commons.wikimedia.org/wiki/File:C._1340_India.jpg)
 3. [Bell (1940)](https://openlibrary.org/works/OL24537405W)

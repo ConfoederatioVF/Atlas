@@ -63,6 +63,7 @@ __Sources:__
 Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org/10.1371/journal.pone.0231866), [Natural Earth](https://www.naturalearthdata.com/), [OpenHistoricalMap](https://www.openhistoricalmap.org/), [OpenStreetMap](https://www.openstreetmap.org/), and [UN OCHA COD-AB](https://data.humdata.org/).
 <details>
 <summary>1. CENTAUR (View 24 other sources)</summary>
+  
 1. [Ari Þorgilsson (1891)](https://archive.org/details/slendingabkersk00smgoog)
 2. [Arneborg (2006)](https://natmus.dk/)
 3. [Borealis CCRI/UNI-CEN (1851-2021)](https://borealisdata.ca/)
@@ -87,9 +88,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 22. [Trudel (1963)](https://openlibrary.org/works/OL2443438W)
 23. [U.S. Census Bureau (TIGER/Line 2019-2024)](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html)
 24. [U.S. Census Office (1894)](https://archive.org/details/reportonindianst1894unit)
+
 </details>
 <details>
 <summary>2. POLARIS (View 26 other sources)</summary>
+
 1. [All-Russian Central Executive Committee (VTsIK, 1920s)](https://istmat.org/)
 2. [Belstat (Belarus)](https://www.belstat.gov.by/)
 3. [Brovka (1969-1975)](https://openlibrary.org/works/OL18635039M)
@@ -171,9 +174,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 19. [Pakistan Bureau of Statistics (PBS)](https://www.pbs.gov.pk/)
 20. [Schwartzberg (1978, 1992)](https://dsal.uchicago.edu/reference/schwartzberg/)
 21. [Subbarayalu (1973)](https://openlibrary.org/works/OL6896356W)
+  
 </details>
 <details>
 <summary>6. CASTLE (View 14 other sources)</summary>
+  
 1. [Ash_Crow (Ritsuryō Kuni Provinces)](https://commons.wikimedia.org/wiki/File:Provinces_of_Japan.svg)
 2. [Berman & Zhang, CHGIS Japan Tokugawa (2004)](https://doi.org/10.7910/DVN/2CVTR0)
 3. [GeoNames (Korea)](https://www.geonames.org/)
@@ -188,9 +193,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 12. [Wikimedia Commons (Goryeo 1020 & 1270)](https://commons.wikimedia.org/wiki/File:History_of_Korea-1020.PNG)
 13. [Wikimedia Commons (Three Kingdoms of Korea)](https://commons.wikimedia.org/wiki/File:History_of_Korea-Three_Kingdoms_Period.svg)
 14. [トムル (Yamato-Emishi Frontier, 7th-9th Century)](https://commons.wikimedia.org/wiki/File:7%E4%B8%96%E7%B4%80%E5%BE%8C%E5%8D%8A%EF%BD%9E8%E4%B8%96%E7%B4%80%E5%89%8D%E5%8D%8A%E3%81%AE%E6%9D%B1%E3%82%A2%E3%82%B8%E3%82%A2.svg)
+  
 </details>
 <details>
 <summary>7. MANDALA (View 50 other sources)</summary>
+  
 1. [Ashvashchandr (Ayutthaya 1468)](https://commons.wikimedia.org/wiki/File:Administrative_Division_of_Ayutthaya_1468.png)
 2. [Baselle (Spanish Philippines 1880)](https://commons.wikimedia.org/wiki/File:Administrative_Divisions_of_the_Philippines_in_1880.svg)
 3. [Bounadi, Volkstelling 1930 (2026)](https://github.com/monirbounadi/volkstelling1930)
@@ -241,9 +248,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 48. [URA Singapore](https://www.ura.gov.sg/)
 49. [VOC & Mataram Treaties (1755-1757)](https://commons.wikimedia.org/wiki/File:Central_Java_1757_after_Treaty_of_Giyanti_and_Salatiga.svg)
 50. [Wyatt (2003)](https://archive.org/details/thailand00davi)
+51. 
 </details>
 <details>
 <summary>8. SARAY (View 38 other sources)</summary>
+  
 1. [Abū al-Fażl (Āʾīn-i Akbarī)](https://archive.org/details/in.ernet.dli.2015.460916)
 2. [Agency on Statistics, Tajikistan](https://www.stat.tj/)
 3. [al-Muqaddasī (985 CE)](https://commons.wikimedia.org/wiki/File:Regions_of_the_Lands_of_Islam_by_al-Muqaddasi.svg)
@@ -282,9 +291,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 36. [Troinitskii (1897 Russian Census)](https://demoscope.ru/weekly/ssp/rus_gub_97.php)
 37. [Turkestan ASSR, Bukhara & Khorezm (1918-1924)](https://istmat.org/)
 38. [Twitchett (1979)](https://doi.org/10.1017/CHOL9780521214469)
+    
 </details>
 <details>
 <summary>9. HANDBOOK (View 28 other sources)</summary>
+  
 1. [Al-Muqaddasi (Bilad al-Sham Ajnad, 9th Century)](https://commons.wikimedia.org/wiki/File:Syria_in_the_9th_century.svg)
 2. [Al-Thurayya Digital Atlas](https://althurayya.github.io/)
 3. [AWMC (Notitia Dignitatum c. 400 CE)](https://github.com/AWMC/Notitia_Dignitatum)
@@ -313,9 +324,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 26. [TÜİK (Turkey 1923-1945)](https://www.tuik.gov.tr/)
 27. [Underlying lk (Ottoman Empire 1609 & 1795)](https://commons.wikimedia.org/wiki/File:Ottoman_Empire_%281609%29.png)
 28. [Wikimedia Commons (Ancient Egyptian Nomes)](https://commons.wikimedia.org/wiki/File:Nomos_bajo_egipto.svg)
+
 </details>
 <details>
 <summary>10. MAGNETIC (View 89 other sources)</summary>
+  
 1. [ACDH-CH HistoGIS](https://histogis.acdh.oeaw.ac.at/)
 2. [ACT Luxembourg (1843-2005)](https://download.data.public.lu/resources/limites-communales-historiques-1/20170724-132611/Limites_communales_historiques_1920-1977.zip)
 3. [Ágoston (2021)](https://press.princeton.edu/books/hardcover/9780691159324/the-last-muslim-conquest)
@@ -405,9 +418,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 87. [Wilson (2016) & Oxford HRE GIS](https://services1.arcgis.com/PTDJItLzolyiewT6/arcgis/rest/services/HRE_administrative_units_pre_1648/FeatureServer/0)
 88. [Wood (1994)](https://archive.org/details/the-merovingian-kingdoms-450-751-ian-wood-first-edition-1994)
 89. [Zeumer (1913)](https://openlibrary.org/works/OL1550890W)
+    
 </details>
 <details>
 <summary>11. QUIPU (View 23 other sources)</summary>
+  
 1. [BCN & INE Chile (2021)](https://www.bcn.cl/siit/mapas_vectoriales)
 2. [Bushnell (1970)](https://openlibrary.org/works/OL3903233W)
 3. [Collier & Sater (2004)](https://archive.org/details/historyofchile180000coll_f7y4)
@@ -431,9 +446,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 21. [Schreiber (1992)](https://openlibrary.org/works/OL25479187W)
 22. [Segreti (1991)](https://openlibrary.org/works/OL2178192W)
 23. [Stangl, HGIS de las Indias (2019)](https://doi.org/10.7910/DVN/29XTPY)
+    
 </details>
 <details>
 <summary>12. JAGUAR (View 31 other sources)</summary>
+  
 1. [Bahamas National Statistical Institute (BNSI)](https://www.bahamas.gov.bs/)
 2. [Barlow (1949)](https://openlibrary.org/works/OL1271706W)
 3. [Berdan et al. (Aztec Empire 1519)](https://commons.wikimedia.org/wiki/File:Aztec_Empire_1519_map-fr.svg)
@@ -465,9 +482,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 29. [U.S. War Department (Census of Porto Rico 1899)](https://archive.org/details/reportoncensusp01ganngoog)
 30. [Wikimedia Commons (Toltec Sphere c. 1000)](https://commons.wikimedia.org/wiki/File:Mapa_tolteca.jpg)
 31. [Yavidaxiu (Centralist Republic of Mexico 1836-1846)](https://commons.wikimedia.org/wiki/File:Divisi%C3%B3n_pol%C3%ADtica_de_M%C3%A9xico_%281836-1846%29.svg)
+    
 </details>
 <details>
 <summary>13. AUSTRAL (View 54 other sources)</summary>
+  
 1. [ABS Australia (ASGC/ASGS & Historical Population)](https://www.abs.gov.au/statistics/people/population/historical-population)
 2. [Andaya (1993)](https://openlibrary.org/works/OL3660176W)
 3. [Anglo-French Condominium of the New Hebrides (1967)](https://pacificdata.org/)
@@ -522,9 +541,11 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 52. [Tuvalu Central Statistics Division (CSD)](https://tuvalu.prism.spc.int/)
 53. [U.S. Census Bureau (Guam, CNMI & TTPI)](https://www.census.gov/)
 54. [Vanuatu Bureau of Statistics (VBoS)](https://vbos.gov.vu/)
+    
 </details>
 <details>
 <summary>14. NICETHI (View 29 other sources)</summary>
+  
 1. [Africa Research Files (Abyssinia 1300-1510)](https://doi.org/10.1371/journal.pone.0182565)
 2. [African Diaspora Atlas (Bight of Benin c. 1800)](https://doi.org/10.3197/096734015x14183179969827)
 3. [Ajayi & Crowder (1985)](https://openlibrary.org/works/OL14940247W)
@@ -554,5 +575,6 @@ Global baselines: [GADM 4.1](https://gadm.org/), [geoBoundaries](https://doi.org
 27. [Thornton (1983)](https://openlibrary.org/works/OL454365W)
 28. [Thornton (1998)](https://openlibrary.org/works/OL454364W)
 29. [Vansina (1966)](https://openlibrary.org/works/OL3452771W)
+    
 </details>
 </details>

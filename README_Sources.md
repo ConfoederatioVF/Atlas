@@ -21,7 +21,7 @@ Certain layers were then subject to manual touch-up.
 
 ### De Jure (Academic) Borders
 Joint database between [Seshat](https://seshat-db.com/), [Correlates of War](https://correlatesofwar.org/data-sets/), and [C-Shapes 2.0](https://icr.ethz.ch/data/cshapes/). Used for statistical purposes.
-Labels for indigenous peoples taken from worldhistorymaps.com
+
 <details>
 <summary>Methodology</summary>
 

@@ -10,9 +10,9 @@ Some of the start/end dates for polities are also incorrect, and we are working 
 </details>
 <details>
 <summary>Methodology</summary>
-Largely based on presence modelling (convex hull) over a borderpool. This means there is a lot of work in terms of manually refining and iterating over the current data at hand, as many borders during conflict periods are poor interpolations which require fixing.
+Largely taken from [Wikipedia](https://www.wikipedia.org/) as part of a web scrape around 2025. Wikimedia maps were largely traced out with further semantic control layers being added. Semantic layers used inferred control over a borderpool with settlements and convex hull wrapping.
 
-A presence model is effectively a scrape of natural language text and web maps that is used to encode the presence of a state or entity at a set of given points (typically settlements), and often via LLMs. Territorial control is then inferred over a borderpool.
+Certain layers were then subject to manual touch-up.
 </details>
 
 ### De Jure (Academic) Borders
